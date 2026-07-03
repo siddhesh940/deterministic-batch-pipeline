@@ -1,0 +1,8 @@
+{"timestamp": "2026-07-03T19:25:51", "level": "INFO", "logger": "batch_pipeline", "message": "Job start", "event": "job_start", "path": "data.csv"}
+{"timestamp": "2026-07-03T19:25:52", "level": "INFO", "logger": "batch_pipeline", "message": "Config loaded", "event": "config_loaded", "path": "config.yaml", "window": 5, "seed": 42}
+{"timestamp": "2026-07-03T19:25:52", "level": "INFO", "logger": "batch_pipeline", "message": "Dataset validation", "event": "dataset_validation", "path": "data.csv"}
+{"timestamp": "2026-07-03T19:25:52", "level": "INFO", "logger": "batch_pipeline", "message": "Rows loaded", "event": "rows_loaded", "rows": 10000}
+{"timestamp": "2026-07-03T19:25:52", "level": "INFO", "logger": "batch_pipeline", "message": "Rolling mean computation", "event": "rolling_mean_computation", "window": 5}
+{"timestamp": "2026-07-03T19:25:52", "level": "INFO", "logger": "batch_pipeline", "message": "Signal generation", "event": "signal_generation"}
+{"timestamp": "2026-07-03T19:25:52", "level": "INFO", "logger": "batch_pipeline", "message": "Metrics", "event": "metrics", "latency_ms": 285.495, "status": "success"}
+{"timestamp": "2026-07-03T19:25:52", "level": "INFO", "logger": "batch_pipeline", "message": "Job completion", "event": "job_completion", "status": "success"}
